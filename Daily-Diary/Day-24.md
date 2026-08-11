@@ -1,6 +1,6 @@
 # Day 24 - Summer Training Report
 
-# Customer Churn Prediction: Data Analysis and NLP Feature Engineering
+# Customer Churn Prediction: Data Analysis and Feature Engineering
 
 **Training Domain:** Artificial Intelligence & Machine Learning (AI & ML) using Python
 
@@ -8,7 +8,7 @@
 
 ## Objective
 
-The objective of today's session was to understand the customer churn prediction problem and prepare data for Machine Learning by performing Exploratory Data Analysis (EDA), analyzing customer behavior, and extracting useful information from textual feedback using Natural Language Processing (NLP) techniques.
+The objective of today's session was to understand the customer churn prediction problem and prepare customer data for Machine Learning. The session focused on Exploratory Data Analysis (EDA), understanding customer behavior, handling different types of features, and introducing basic NLP-based feature extraction from customer feedback.
 
 ---
 
@@ -16,44 +16,48 @@ The objective of today's session was to understand the customer churn prediction
 
 ### 1. Introduction to Customer Churn Prediction
 
-- Understanding customer churn and its business impact.
-- Importance of customer retention.
+- Understanding the concept of customer churn.
+- Importance of customer retention in business.
 - Introduction to the Customer Churn dataset.
 - Understanding numerical, categorical, text, and target variables.
+- Identifying factors that may influence customer churn.
 
 ### 2. Dataset Loading and Exploration
 
 - Loading the dataset using Pandas.
-- Examining dataset dimensions.
-- Displaying sample records.
-- Understanding dataset structure and customer attributes.
+- Examining the dataset dimensions.
+- Displaying sample records using `head()`.
+- Checking column names and data types.
+- Understanding the structure of customer-related data.
 
 ### 3. Exploratory Data Analysis (EDA)
 
-- Analyzing customer churn distribution.
+- Analyzing the distribution of churned and non-churned customers.
 - Studying customer demographics and usage patterns.
-- Comparing:
-  - Tenure vs Churn
-  - Monthly Charges vs Churn
-  - Support Tickets vs Churn
-  - Contract Type vs Churn
-- Understanding customer behavior using graphical visualizations.
+- Comparing customer features with churn status.
+- Analyzing:
+  - Tenure vs. Churn
+  - Monthly Charges vs. Churn
+  - Support Tickets vs. Churn
+  - Contract Type vs. Churn
+- Using visualizations to identify patterns and differences between customer groups.
 
-### 4. NLP Behavior Analysis
+### 4. Introduction to NLP and Text Features
 
 - Introduction to Natural Language Processing (NLP).
-- Importance of customer feedback analysis.
-- Understanding customer reviews.
-- Introduction to TF-IDF (Term Frequency–Inverse Document Frequency).
-- Extracting meaningful text features from customer feedback.
+- Understanding the importance of analyzing customer feedback.
+- Examining customer feedback and review text.
+- Introduction to text preprocessing.
+- Understanding the basic concept of TF-IDF (Term Frequency–Inverse Document Frequency).
+- Converting text data into numerical features for Machine Learning.
 
-### 5. Data Preprocessing
+### 5. Feature Engineering and Preprocessing
 
+- Identifying numerical and categorical features.
 - Encoding categorical variables using One-Hot Encoding.
-- Transforming customer feedback into numerical TF-IDF features.
-- Selecting numerical features.
-- Combining numerical, categorical, and text features into a single feature matrix.
-- Preparing the dataset for Machine Learning models.
+- Converting customer feedback into numerical features using TF-IDF.
+- Selecting relevant features for Machine Learning.
+- Combining different types of features into a structured feature set.
 
 ---
 
@@ -62,14 +66,14 @@ The objective of today's session was to understand the customer churn prediction
 During the practical session, I performed the following activities:
 
 - Loaded the Customer Churn dataset using Pandas.
-- Explored customer information and dataset structure.
-- Analyzed churn distribution using graphical visualizations.
-- Compared numerical features with customer churn.
-- Studied the relationship between contract type and churn.
-- Examined customer feedback samples.
-- Applied TF-IDF Vectorization to convert text reviews into numerical features.
+- Inspected the dataset structure, columns, and sample records.
+- Analyzed the distribution of customer churn.
+- Compared customer-related numerical features with churn status.
+- Studied the relationship between contract type and customer churn.
+- Examined sample customer feedback.
+- Practiced converting text feedback into numerical features using TF-IDF.
 - Encoded categorical variables using One-Hot Encoding.
-- Combined numerical, categorical, and NLP features to prepare the final dataset for model training.
+- Prepared numerical, categorical, and text-based features for further Machine Learning processing.
 
 ---
 
@@ -77,16 +81,16 @@ During the practical session, I performed the following activities:
 
 By the end of today's session, I was able to:
 
-- Understand the concept of customer churn prediction.
-- Analyze customer behavior using EDA.
-- Interpret different visualizations related to customer churn.
-- Understand the basics of Natural Language Processing.
-- Apply TF-IDF for customer feedback analysis.
-- Perform feature engineering using numerical, categorical, and text data.
-- Prepare datasets for Machine Learning model development.
+- Understand the concept and importance of customer churn prediction.
+- Explore customer datasets using Pandas.
+- Perform EDA to identify patterns related to customer churn.
+- Understand the basic role of NLP in analyzing text data.
+- Understand the purpose of TF-IDF for converting text into numerical features.
+- Apply One-Hot Encoding to categorical data.
+- Understand how different types of features can be prepared for Machine Learning.
 
 ---
 
 ## Conclusion
 
-Today's session focused on understanding the customer churn prediction problem and preparing the dataset for Machine Learning. By performing Exploratory Data Analysis, applying Natural Language Processing to customer feedback, and combining multiple feature types, I learned how to create a well-structured dataset suitable for predictive modeling.
+Today's session focused on Customer Churn Prediction, Exploratory Data Analysis, and basic feature engineering. Through practical exercises, I learned how to explore customer data, analyze factors related to churn, handle categorical features, and understand the use of TF-IDF for extracting numerical features from customer feedback. These concepts provided practical experience in preparing mixed-type datasets for further Machine Learning model development.

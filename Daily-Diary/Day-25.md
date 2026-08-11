@@ -8,7 +8,7 @@
 
 ## Objective
 
-The objective of today's session was to build Machine Learning models for customer churn prediction, evaluate their performance using different classification metrics, analyze feature importance, and perform churn prediction for new customer data.
+The objective of today's session was to train Machine Learning models for customer churn prediction and evaluate their performance using different classification metrics. The session also focused on comparing classification models, understanding feature importance, and making predictions for new customer data.
 
 ---
 
@@ -16,12 +16,14 @@ The objective of today's session was to build Machine Learning models for custom
 
 ### 1. Train-Test Data Preparation
 
-- Splitting the dataset into training and testing sets.
-- Understanding the importance of training and testing data.
-- Maintaining class distribution using stratified sampling.
+- Splitting the prepared dataset into training and testing sets.
+- Understanding the importance of separate training and testing data.
+- Maintaining a balanced class distribution using stratified sampling.
+- Preparing input features (`X`) and target variable (`y`).
 
 ### 2. Machine Learning Model Training
 
+- Introduction to classification models for customer churn prediction.
 - Training a Logistic Regression model.
 - Training a Random Forest Classifier.
 - Generating predictions using trained models.
@@ -29,29 +31,36 @@ The objective of today's session was to build Machine Learning models for custom
 
 ### 3. Model Evaluation
 
-- Evaluating prediction accuracy.
+- Evaluating model performance using Accuracy.
 - Understanding the Confusion Matrix.
-- Interpreting the Classification Report.
-- Comparing model performance using evaluation metrics.
+- Interpreting:
+  - True Positive (TP)
+  - True Negative (TN)
+  - False Positive (FP)
+  - False Negative (FN)
+- Understanding the Classification Report.
+- Comparing the performance of Logistic Regression and Random Forest.
 
 ### 4. Feature Importance Analysis
 
 - Understanding feature importance in Random Forest.
-- Identifying the most influential features affecting customer churn.
-- Visualizing feature importance using graphical representation.
+- Identifying features that contribute most to churn prediction.
+- Comparing the relative importance of different input features.
+- Visualizing feature importance using a bar chart.
 
 ### 5. Customer Churn Prediction
 
-- Creating a prediction function for new customer data.
-- Processing numerical, categorical, and text inputs.
-- Predicting customer churn using the trained model.
-- Understanding practical applications of churn prediction in business.
+- Understanding how trained models can be used for new customer data.
+- Preparing new customer information in the required feature format.
+- Generating churn predictions using the trained model.
+- Understanding the practical application of churn prediction in customer retention.
 
-### 6. Project Summary
+### 6. Project Workflow Review
 
 - Reviewing the complete customer churn prediction workflow.
-- Understanding the integration of NLP and Machine Learning.
-- Importance of predictive analytics in customer retention strategies.
+- Understanding the steps from data exploration to model prediction.
+- Connecting data preprocessing, feature engineering, model training, and evaluation.
+- Understanding the role of Machine Learning in customer retention.
 
 ---
 
@@ -60,14 +69,17 @@ The objective of today's session was to build Machine Learning models for custom
 During the practical session, I performed the following activities:
 
 - Split the prepared dataset into training and testing sets.
-- Trained Logistic Regression and Random Forest models.
-- Generated predictions for testing data.
-- Evaluated model performance using Accuracy, Confusion Matrix, and Classification Report.
-- Compared the performance of both classification models.
+- Applied stratified splitting to maintain the class distribution.
+- Trained a Logistic Regression model.
+- Trained a Random Forest Classifier.
+- Generated predictions for the testing dataset.
+- Evaluated both models using Accuracy, Confusion Matrix, and Classification Report.
+- Compared the performance of Logistic Regression and Random Forest.
 - Analyzed feature importance using the Random Forest model.
-- Created a prediction function for new customer data.
-- Tested customer churn prediction using sample customer information.
-- Reviewed the complete end-to-end Machine Learning pipeline.
+- Created a feature importance visualization.
+- Prepared sample customer information for prediction.
+- Generated a churn prediction using the trained Machine Learning model.
+- Reviewed the complete customer churn prediction workflow.
 
 ---
 
@@ -75,16 +87,17 @@ During the practical session, I performed the following activities:
 
 By the end of today's session, I was able to:
 
-- Split datasets for Machine Learning model development.
-- Train Logistic Regression and Random Forest classifiers.
-- Evaluate classification models using different performance metrics.
-- Interpret Confusion Matrices and Classification Reports.
-- Analyze feature importance for better model interpretation.
-- Predict customer churn using trained Machine Learning models.
-- Understand the complete workflow of an end-to-end customer churn prediction project.
+- Prepare training and testing datasets for classification problems.
+- Train Logistic Regression and Random Forest models.
+- Generate predictions using trained Machine Learning models.
+- Evaluate classification models using Accuracy, Confusion Matrix, and Classification Report.
+- Understand the importance of different features in Random Forest.
+- Interpret feature importance using graphical visualization.
+- Use a trained model to predict customer churn for new data.
+- Understand the basic workflow of an end-to-end Machine Learning project.
 
 ---
 
 ## Conclusion
 
-Today's session completed the customer churn prediction project by training and evaluating Machine Learning models using both numerical and textual data. Through practical implementation, I learned how to compare classification models, interpret evaluation metrics, analyze feature importance, and develop a predictive system capable of estimating customer churn for new customer profiles.
+Today's session focused on training and evaluating Machine Learning models for customer churn prediction. Through practical implementation, I learned how to prepare data for model training, build Logistic Regression and Random Forest classifiers, evaluate their performance, analyze feature importance, and generate predictions for new customer data. This session helped me understand how the concepts learned throughout the training can be combined to develop a practical Machine Learning solution for customer churn prediction.

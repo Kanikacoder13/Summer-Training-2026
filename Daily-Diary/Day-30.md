@@ -31,7 +31,7 @@ To review the completed Email Spam Detection System, understand its overall work
 ## Key Learning Outcomes
 
 - Gained an understanding of the complete machine learning project development lifecycle.
-- Learned how different components work together in an end-to-end application.
+- Learned how the different components work together in an end-to-end application.
 - Improved knowledge of model testing and project documentation.
 - Understood the practical application of NLP and machine learning in email filtering.
 - Consolidated the concepts and practical skills acquired during the training.
